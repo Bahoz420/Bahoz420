@@ -2,7 +2,7 @@
 
 ### Hi, I'm Mahere
 
-I build apps at [Fluxera](https://fluxera.us): small, focused apps for iPhone and Android.
+I build apps at [Fluxera](https://fluxera.us): small, focused apps for iPhone and Android. Lumino is a team project with [Canni](https://github.com/Canni22), who made most of its design and all of its sounds.
 
 | App | What it does | Get it |
 |---|---|---|
@@ -17,4 +17,4 @@ I build apps at [Fluxera](https://fluxera.us): small, focused apps for iPhone an
 
 ### Contact
 
-[fluxera.us](https://fluxera.us) · dev@fluxera.us · [X @Mahere_Fluxera](https://x.com/Mahere_Fluxera) · we are hiring: [fluxera.us/jobs](https://fluxera.us/jobs)
+[fluxera.us](https://fluxera.us) · dev@fluxera.us · [X @Mahere_Fluxera](https://x.com/Mahere_Fluxera)
