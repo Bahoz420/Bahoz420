@@ -3,7 +3,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="Mahere, founder of Fluxera. I design and build privacy-first apps for iPhone and Android, from the model on the device to the backend at the edge.">
 </picture>
 
-I run [Fluxera](https://fluxera.us), a small software studio that builds its own apps and software for clients. I take an app the whole way: interface, native code, on-device models, the backend at the edge and the store listing. Lumino is a team project with [Canni](https://github.com/Canni22), who made most of its design and all of its sounds.
+I run [Fluxera](https://fluxera.us), a small software studio that builds its own apps and software for clients. I take an app the whole way: interface, native code, on-device models, the backend at the edge and the store listing. With my team partner [Canni](https://github.com/Canni22) I run [Code Labor](https://code-labor.com), where we built Lumino and other projects together. Canni made most of Lumino's design and all of its sounds.
 
 ## What leaves the phone
 
@@ -23,7 +23,7 @@ Most of what I build runs on the device. Each diagram shows where that line is a
 
 [**AppXpose**](https://appxpose.app) unpacks an app on your Android phone and matches its code against 270+ tracker signatures. Pattern matching decides, the language model only explains. New trackers are confirmed across many devices and reach every phone without an app update. On iPhone it reads the App Privacy Report instead. [App Store](https://apps.apple.com/app/id6832552962) and [Google Play](https://play.google.com/store/apps/details?id=com.appxpose.app)
 
-Also live: [**Lumino**](https://lumino.fluxera.us), a cosmic pet for iPhone, drawn with Skia on the UI thread and translated into twenty languages. [App Store](https://apps.apple.com/app/id6818081961)
+Also live: [**Lumino**](https://lumino.fluxera.us), a cosmic pet for iPhone that Canni and I built at Code Labor, drawn with Skia on the UI thread and translated into twenty languages. [App Store](https://apps.apple.com/app/id6818081961)
 
 ## Open source
 
